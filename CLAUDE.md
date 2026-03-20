@@ -10,10 +10,17 @@ Complete social media aanwezigheid opzetten voor VIBO IT CONSULTING BV.
 - **Tone of voice:** Professioneel maar toegankelijk, expert maar niet arrogant
 - **Taal:** Nederlands (primair), Engels (secundair)
 - **CEO:** Vincent Bouillart
+- **Website:** https://vibo-it.be/
+
+## Bestaande Accounts
+- **LinkedIn (Vincent persoonlijk):** https://www.linkedin.com/in/vincentbouillart/
+- **Facebook:** https://www.facebook.com/profile.php?id=61580253793249
+- **Instagram:** NOG NIET AANGEMAAKT - moet nog gecreëerd worden
 
 ## Kanaal Strategie
 ### LinkedIn (PRIORITEIT 1 - B2B)
-- Bedrijfspagina: thought leadership, diensten, cases
+- Vincent's persoonlijk profiel optimaliseren als thought leader
+- LinkedIn bedrijfspagina voor VIBO IT CONSULTING BV aanmaken (als die nog niet bestaat)
 - Vincent personal: expert positioning, netwerk, engagement
 - 3-5 posts per week
 - Formats: text posts, carousels, artikelen, polls
