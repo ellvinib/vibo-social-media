@@ -1,0 +1,147 @@
+/*
+ * VIBO IT CONSULTING BV — Design Tokens
+ * Gebruik deze CSS variabelen als basis voor alle social media
+ * visuals, website componenten, en digitale assets.
+ *
+ * Referentie: social-media-brand-kit.md
+ */
+
+:root {
+  /* ─── Primaire Kleuren ─── */
+  --vibo-primary: #0A2463;
+  --vibo-accent: #247BA0;
+  --vibo-white: #FFFFFF;
+
+  /* ─── Secundaire Kleuren ─── */
+  --vibo-green: #2ECC71;
+  --vibo-orange: #F39C12;
+  --vibo-purple: #8E44AD;
+
+  /* ─── Neutrale Kleuren ─── */
+  --vibo-dark-grey: #2C3E50;
+  --vibo-medium-grey: #7F8C8D;
+  --vibo-light-grey: #ECF0F1;
+
+  /* ─── Gradients ─── */
+  --vibo-gradient-primary: linear-gradient(135deg, #0A2463, #247BA0);
+  --vibo-gradient-ai: linear-gradient(135deg, #247BA0, #8E44AD);
+  --vibo-gradient-growth: linear-gradient(135deg, #247BA0, #2ECC71);
+
+  /* ─── Typografie ─── */
+  --vibo-font-primary: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  --vibo-font-mono: 'JetBrains Mono', Consolas, monospace;
+
+  --vibo-font-weight-regular: 400;
+  --vibo-font-weight-medium: 500;
+  --vibo-font-weight-semibold: 600;
+  --vibo-font-weight-bold: 700;
+
+  /* ─── Tekstgroottes (Social Media) ─── */
+  --vibo-text-slide-title: 48px;
+  --vibo-text-slide-subtitle: 28px;
+  --vibo-text-body: 20px;
+  --vibo-text-label: 14px;
+  --vibo-text-stat: 64px;
+
+  /* ─── Tekstgroottes (Mobiel) ─── */
+  --vibo-text-slide-title-mobile: 36px;
+  --vibo-text-slide-subtitle-mobile: 22px;
+  --vibo-text-body-mobile: 16px;
+  --vibo-text-label-mobile: 12px;
+  --vibo-text-stat-mobile: 48px;
+
+  /* ─── Lijnhoogte ─── */
+  --vibo-leading-tight: 1.1;
+  --vibo-leading-snug: 1.3;
+  --vibo-leading-normal: 1.5;
+
+  /* ─── Spacing ─── */
+  --vibo-space-xs: 4px;
+  --vibo-space-sm: 8px;
+  --vibo-space-md: 16px;
+  --vibo-space-lg: 24px;
+  --vibo-space-xl: 32px;
+  --vibo-space-2xl: 48px;
+  --vibo-space-3xl: 64px;
+
+  /* ─── Border Radius ─── */
+  --vibo-radius-sm: 4px;
+  --vibo-radius-md: 8px;
+  --vibo-radius-lg: 12px;
+  --vibo-radius-xl: 16px;
+  --vibo-radius-full: 9999px;
+
+  /* ─── Schaduwen ─── */
+  --vibo-shadow-sm: 0 2px 4px rgba(10, 36, 99, 0.06);
+  --vibo-shadow-md: 0 4px 12px rgba(10, 36, 99, 0.08);
+  --vibo-shadow-lg: 0 8px 24px rgba(10, 36, 99, 0.12);
+
+  /* ─── Accent Bar ─── */
+  --vibo-accent-bar-width: 4px;
+
+  /* ─── Icoon Stroke ─── */
+  --vibo-icon-stroke: 2px;
+
+  /* ─── Overlay ─── */
+  --vibo-overlay-dark: rgba(10, 36, 99, 0.5);
+  --vibo-overlay-light: rgba(10, 36, 99, 0.1);
+}
+
+/* ─── Utility Classes ─── */
+
+.vibo-bg-primary { background: var(--vibo-gradient-primary); }
+.vibo-bg-ai { background: var(--vibo-gradient-ai); }
+.vibo-bg-growth { background: var(--vibo-gradient-growth); }
+.vibo-bg-solid { background-color: var(--vibo-primary); }
+
+.vibo-text-primary { color: var(--vibo-primary); }
+.vibo-text-accent { color: var(--vibo-accent); }
+.vibo-text-white { color: var(--vibo-white); }
+.vibo-text-body { color: var(--vibo-dark-grey); }
+.vibo-text-muted { color: var(--vibo-medium-grey); }
+
+.vibo-font-bold { font-weight: var(--vibo-font-weight-bold); }
+.vibo-font-semibold { font-weight: var(--vibo-font-weight-semibold); }
+.vibo-font-medium { font-weight: var(--vibo-font-weight-medium); }
+
+.vibo-accent-bar {
+  border-left: var(--vibo-accent-bar-width) solid var(--vibo-accent);
+  padding-left: var(--vibo-space-md);
+}
+
+.vibo-card {
+  background: var(--vibo-white);
+  border-radius: var(--vibo-radius-lg);
+  box-shadow: var(--vibo-shadow-md);
+  padding: var(--vibo-space-xl);
+}
+
+.vibo-stat {
+  font-family: var(--vibo-font-primary);
+  font-size: var(--vibo-text-stat);
+  font-weight: var(--vibo-font-weight-bold);
+  color: var(--vibo-primary);
+  line-height: var(--vibo-leading-tight);
+}
+
+.vibo-slide-title {
+  font-family: var(--vibo-font-primary);
+  font-size: var(--vibo-text-slide-title);
+  font-weight: var(--vibo-font-weight-bold);
+  line-height: var(--vibo-leading-tight);
+}
+
+.vibo-cta-button {
+  background-color: var(--vibo-accent);
+  color: var(--vibo-white);
+  font-family: var(--vibo-font-primary);
+  font-weight: var(--vibo-font-weight-semibold);
+  padding: var(--vibo-space-md) var(--vibo-space-xl);
+  border-radius: var(--vibo-radius-md);
+  border: none;
+  cursor: pointer;
+}
+
+.vibo-cta-button:hover {
+  background-color: var(--vibo-primary);
+}
